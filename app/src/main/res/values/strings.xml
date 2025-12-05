@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">WorldCinema</string>
+    <string name="Email">E-mail</string>
+    <string name="EmailHint">you@example.com</string>
+    <string name="Password">Пароль</string>
+    <string name="PasswordHint">Ваш пароль</string>
+    <string name="LogIn">Войти</string>
+    <string name="obsuj">Обсуждения</string>
+    <string name="Liked">Избранное</string>
+    <string name="New">Новые</string>
+    <string name="Lucifer">Lucifer</string>
+    <string name="The_Witcher">The Witcher</string>
+    <string name="LOST">LOST</string>
+    <string name="The_Magicans">The Magicans</string>
+</resources>
