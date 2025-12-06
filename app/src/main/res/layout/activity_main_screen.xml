@@ -3,76 +3,86 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".main_screen"
-    android:orientation="vertical">
+    android:orientation="vertical"
+    tools:context=".main_screen">
+
     <LinearLayout
-        android:layout_marginTop="20dp"
-        android:layout_gravity="center"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp">
+
         <LinearLayout
 
-            android:layout_marginLeft="15dp"
             android:layout_width="70dp"
             android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
             android:orientation="vertical">
+
             <androidx.appcompat.widget.AppCompatImageButton
-                android:onClick="CharList"
-                android:layout_gravity="center"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:src="@drawable/round"/>
-            <TextView
-                android:textSize="12dp"
                 android:layout_gravity="center"
+                android:onClick="CharList"
+                android:src="@drawable/round" />
+
+            <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_gravity="center"
                 android:text="@string/obsuj"
-                android:textColor="@color/white"/>
+                android:textColor="@color/white"
+                android:textSize="12dp" />
 
 
         </LinearLayout>
+
         <LinearLayout
-            android:layout_marginLeft="15dp"
             android:layout_width="70dp"
             android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
             android:orientation="vertical">
+
             <androidx.appcompat.widget.AppCompatImageButton
-                android:onClick="CharList"
-                android:layout_gravity="center"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:src="@drawable/round_"/>
-            <TextView
-                android:textSize="12dp"
                 android:layout_gravity="center"
+                android:onClick="CharList"
+                android:src="@drawable/round_" />
+
+            <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_gravity="center"
                 android:text="@string/obsuj"
-                android:textColor="@color/white"/>
+                android:textColor="@color/white"
+                android:textSize="12dp" />
 
 
         </LinearLayout>
     </LinearLayout>
+
     <LinearLayout
-        android:layout_marginTop="10dp"
-        android:layout_marginLeft="15dp"
         android:layout_width="70dp"
         android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="10dp"
         android:orientation="vertical">
+
         <androidx.appcompat.widget.AppCompatImageButton
-            android:onClick="LikedList"
-            android:layout_gravity="center"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:src="@drawable/round2"/>
-        <TextView
-            android:textSize="12dp"
             android:layout_gravity="center"
+            android:onClick="LikedList"
+            android:src="@drawable/round2" />
+
+        <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_gravity="center"
             android:text="@string/Liked"
-            android:textColor="@color/white"/>
+            android:textColor="@color/white"
+            android:textSize="12dp" />
 
 
     </LinearLayout>
